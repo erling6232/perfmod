@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 <!--next-version-placeholder-->
 
+## [v0.2.0] - 2026-12-08
+* Release
+
 ## [v0.2.0-dev12] - 2026-11-04
 * compute_peak_amp: Correctly return 3 values when peak amp is not found, not 2.
 * Modified license specifier to be compatible with todays build tools.
